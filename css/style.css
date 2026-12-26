@@ -1,0 +1,337 @@
+body {
+    background-color: #fce8f1;
+}
+
+.hero {
+    min-height: calc(100vh - 45px);
+    padding: 120px 0;
+    background-image: url("../images/menstrual-health.png");
+    background-size: 100% 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.navbar {
+    background: rgba(255, 255, 255, 0.80);
+
+}
+
+.navbar-brand {
+    color: #c45b89 !important;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #493744;
+    margin-left: 15px;
+}
+
+.hero {
+    padding: 120px 0;
+    min-height: 550px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #b45482;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.btn-primary {
+    background-color: #c45b89;
+    border: none;
+    padding: 12px 28px;
+}
+
+.btn-primary:hover {
+    background-color: #a94d79;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.about {
+    background: rgba(255, 255, 255, 0.88);
+    padding: 50px 30px;
+    margin: 30px 20px;
+    border-radius: 15px;
+}
+
+.about h2 {
+    color: #bd5485;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.about p {
+    color: #333;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.features {
+    background: rgba(255, 255, 255, 0.88);
+    margin: 30px 20px;
+    border-radius: 15px;
+}
+
+.features h2 {
+    color: #bd5485;
+    font-weight: bold;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h4 {
+    color: #bd5485;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #444;
+    line-height: 1.7;
+}
+/* AWARENESS SECTION */
+
+.awareness {
+    background: rgba(255, 255, 255, 0.88);
+    margin: 30px 20px;
+    border-radius: 15px;
+}
+
+.awareness h2 {
+    color: #bd5485;
+    font-weight: bold;
+}
+
+.awareness-card {
+    background: white;
+    padding: 30px;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.awareness-card:hover {
+    transform: translateY(-5px);
+}
+
+.awareness-card h4 {
+    color: #bd5485;
+    margin-bottom: 15px;
+}
+
+.awareness-card p {
+    color: #444;
+    line-height: 1.7;
+}/* FLOWER BLOOM ANIMATION */
+
+.awareness {
+    opacity: 0;
+    transform: translateY(100px) scale(0.85);
+    transition: all 1.2s ease;
+}
+
+.awareness.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.awareness-card {
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.8s ease;
+}
+
+.awareness.show .awareness-card {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.awareness.show .awareness-card:nth-child(1) {
+    transition-delay: 0.2s;
+}
+
+.awareness.show .awareness-card:nth-child(2) {
+    transition-delay: 0.5s;
+}
+
+.awareness.show .awareness-card:nth-child(3) {
+    transition-delay: 0.8s;
+}
+/* FLOWER BLOOM DESIGN */
+
+.bloom-container {
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.flower {
+    position: relative;
+    width: 180px;
+    height: 180px;
+}
+
+.petal {
+    position: absolute;
+    width: 65px;
+    height: 105px;
+    left: 57px;
+    top: 0;
+    background: linear-gradient(135deg, #ffb6d5, #d95b9b);
+    border-radius: 50% 50% 45% 45%;
+    transform-origin: bottom center;
+    transform: rotate(0deg) translateY(-15px) scale(0.15);
+    opacity: 0.9;
+    transition: transform 1.5s ease;
+}
+
+/* AWARENESS POPUP EFFECT */
+
+.awareness {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.awareness.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.cycle-timeline {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.cycle-timeline img {
+    width: 90%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 15px;
+}
+/* MENSTRUAL CYCLE TIMELINE */
+
+.cycle-timeline {
+    background: transparent !important;
+    margin: 30px 20px;
+    padding: 50px 20px;
+    border-radius: 15px;
+    position: relative;
+}
+
+
+.cycle-timeline h2 {
+    color: #bd5485;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.cycle-timeline p {
+    color: #444;
+    line-height: 1.7;
+}
+
+.cycle-card {
+    background: white;
+    padding: 25px 18px;
+    height: 100%;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-top: 5px solid #e9a4c2;
+    transition: 0.3s;
+}
+
+.cycle-card:hover {
+    transform: translateY(-7px);
+}
+
+.cycle-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.cycle-card h4 {
+    color: #bd5485;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.cycle-card h6 {
+    color: #a45b7d;
+    margin: 12px 0;
+}
+
+.cycle-card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+/* FOOTER SECTION */
+
+.footer {
+    background: rgba(255, 230, 240, 0.95);
+    padding: 40px 20px 20px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.footer h3 {
+    color: #bd5485;
+    font-weight: bold;
+    font-size: 26px;
+}
+
+.footer p {
+    color: #493744;
+    margin: 12px 0;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #493744;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    color: #bd5485;
+}
+
+.footer hr {
+    border-color: #bd5485;
+}
+
+.footer .copyright {
+    font-size: 14px;
+    margin-bottom: 0;
+}
