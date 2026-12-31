@@ -35,11 +35,8 @@
                 <a href="#features" class="nav-link d-inline"
    data-en="FEATURES" data-ml="സവിശേഷതകൾ">FEATURES</a>   
 
-                <a class="nav-link" href="login.html"
-                           data-en="LOGIN"
-                          data-ml="ലോഗിൻ">
-                               LOGIN
-                </a>
+                <a href="#" class="btn btn-primary ms-2"
+                   data-en="LOGIN" data-ml="ലോഗിൻ">LOGIN</a>
 
                 <select id="language" class="form-select d-inline-block w-auto ms-2">
                     <option value="en">English</option>
@@ -581,7 +578,41 @@
 </button>
 
 </section>
+<div class="memory-game-container">
 
+    <div id="memory-game" class="memory-board"></div>
+
+    <p id="memory-message">
+        Find all matching pairs! 🌸
+    </p>
+
+    <p id="memory-score">Moves: 0</p>
+
+    <button class="game-btn" onclick="startMemoryGame()">
+        Start Game
+    </button>
+<div id="memory-game" class="memory-board"></div>
+<h4 id="level-title">Level 1 - Easy 🌸</h4>
+
+<p id="level-progress">Level 1 of 10</p>
+
+<p id="memory-timer">Time: 00:00</p>
+
+<select id="memory-level" class="form-select mb-3">
+    <option value="1">Level 1 - Easy</option>
+    <option value="2" disabled>Level 2 - Easy 🔒</option>
+    <option value="3" disabled>Level 3 - Medium 🔒</option>
+    <option value="4" disabled>Level 4 - Medium 🔒</option>
+    <option value="5" disabled>Level 5 - Medium 🔒</option>
+    <option value="6" disabled>Level 6 - Hard 🔒</option>
+    <option value="7" disabled>Level 7 - Hard 🔒</option>
+    <option value="8" disabled>Level 8 - Very Hard 🔒</option>
+    <option value="9" disabled>Level 9 - Expert 🔒</option>
+    <option value="10" disabled>Level 10 - Master 🔒</option>
+</select>
+</div>
+<p id="memory-score">Moves: 0</p>
+<p id="memory-points">Total Points: 0</p>
 <!-- FOOTER SECTION -->
 <footer class="footer">
     <div class="container text-center">
