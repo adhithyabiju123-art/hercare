@@ -442,3 +442,48 @@ body {
     color: #bd5485;
     font-weight: bold;
 }
+/* LOGIN SECTION */
+
+.login-section {
+    padding: 60px 20px;
+}
+
+.login-box {
+    max-width: 450px;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 40px 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(189, 84, 133, 0.15);
+    border-top: 5px solid #bd5485;
+}
+
+.login-box h2 {
+    color: #bd5485;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.login-box p {
+    color: #493744;
+}
+
+.login-box .form-control {
+    padding: 12px;
+    border: 1px solid #e9a4c2;
+    border-radius: 10px;
+}
+
+.login-box .form-control:focus {
+    border-color: #bd5485;
+    box-shadow: 0 0 5px rgba(189, 84, 133, 0.3);
+}
+
+.login-box a {
+    color: #bd5485;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-box a:hover {
+    text-decoration: underline;
+}
