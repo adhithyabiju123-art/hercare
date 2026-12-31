@@ -487,3 +487,80 @@ body {
 .login-box a:hover {
     text-decoration: underline;
 }
+/* FIX GAME SECTION ALIGNMENT */
+
+.games-section .row {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.games-section .col-md-4 {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.game-card {
+    width: 100%;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.game-card .game-btn {
+    margin-top: auto;
+}
+
+.memory-board {
+    display: grid;
+    grid-template-columns: repeat(4, 65px);
+    justify-content: center;
+    gap: 12px;
+    width: max-content;
+    margin: 25px auto;
+}
+.interactive-zone {
+    text-align: center;
+}
+
+.interactive-zone .row {
+    justify-content: center;
+}
+
+.interactive-zone .game-card {
+    width: 100%;
+    min-height: 280px;
+}
+
+#memory-game-section {
+    width: 100%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#memory-game-section .game-btn {
+    margin: 15px auto;
+}
+
+.memory-board {
+    margin: 25px auto;
+}
+.memory-logo {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.memory-logo:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+#memory-game-section {
+    display: none;
+    background: white;
+    padding: 40px 20px;
+    border-radius: 20px;
+    margin-top: 40px;
+}

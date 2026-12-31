@@ -123,3 +123,11 @@ function startMemoryGame() {
     document.getElementById("memory-message").textContent =
         "Find all matching pairs! 🌸";
 }
+function openMemoryGame() {
+
+    document.getElementById("memory-game-section").style.display = "block";
+
+    document.getElementById("memory-game-section")
+        .scrollIntoView({ behavior: "smooth" });
+
+}

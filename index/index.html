@@ -474,145 +474,73 @@
     <div class="container">
 
         <div class="text-center mb-5">
-
             <h2 data-en="Interactive Zone"
                 data-ml="ഇന്ററാക്ടീവ് സോൺ">
                 Interactive Zone
             </h2>
 
-            <p data-en="A Little Fun, A Little Relaxation 🌸"
-               data-ml="അൽപ്പം വിനോദം, അൽപ്പം വിശ്രമം 🌸">
-                A Little Fun, A Little Relaxation 🌸
-            </p>
-
-            <p data-en="Refresh your mind with fun and relaxing activities."
-               data-ml="രസകരവും വിശ്രമകരവുമായ പ്രവർത്തനങ്ങളിലൂടെ മനസ്സ് പുതുക്കൂ.">
-                Refresh your mind with fun and relaxing activities.
-            </p>
-
+            <p>A Little Fun, A Little Relaxation 🌸</p>
+            <p>Refresh your mind with fun and relaxing activities.</p>
         </div>
 
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
 
             <!-- MEMORY GAME -->
             <div class="col-md-4">
                 <div class="game-card text-center">
-
                     <div class="game-icon">🧠</div>
-
-                    <h4 data-en="Memory Match"
-                        data-ml="മെമ്മറി ഗെയിം">
-                        Memory Match
-                    </h4>
-
-                    <p data-en="Match the identical cards and test your memory."
-                       data-ml="ഒരേപോലെയുള്ള കാർഡുകൾ കണ്ടെത്തി ഓർമ്മശക്തി പരീക്ഷിക്കൂ.">
-                        Match the identical cards and test your memory.
-                    </p>
+                    <h4>Memory Match</h4>
+                    <p>Match the identical cards and test your memory.</p>
 
                     <button class="game-btn" type="button"
-                            disabled>
-                        Let's play
+                        onclick="document.getElementById('memory-game-section').scrollIntoView({behavior:'smooth'})">
+                        Let's Play
                     </button>
-
                 </div>
             </div>
 
             <!-- RELAXATION GAME -->
             <div class="col-md-4">
                 <div class="game-card text-center">
-
                     <div class="game-icon">🌷</div>
-
-                    <h4 data-en="Relax & Breathe"
-                        data-ml="വിശ്രമിക്കൂ">
-                        Relax & Breathe
-                    </h4>
-
-                    <p data-en="Take a peaceful break with simple breathing activities."
-                       data-ml="ലളിതമായ ശ്വസന പ്രവർത്തനങ്ങളിലൂടെ മനസ്സിന് വിശ്രമം നൽകൂ.">
-                        Take a peaceful break with simple breathing activities.
-                    </p>
-
-                    <button class="game-btn" type="button"
-                            disabled>
-                        Let's play
-                    </button>
-
+                    <h4>Relax & Breathe</h4>
+                    <p>Take a peaceful break with simple breathing activities.</p>
+                    <button class="game-btn" disabled>Let's Play</button>
                 </div>
             </div>
 
             <!-- WORD PUZZLE -->
             <div class="col-md-4">
                 <div class="game-card text-center">
-
                     <div class="game-icon">🎀</div>
-
-                    <h4 data-en="Health Word Puzzle"
-                        data-ml="ഹെൽത്ത് വേഡ് പസിൽ">
-                        Health Word Puzzle
-                    </h4>
-
-                    <p data-en="Discover health-related words through fun puzzles."
-                       data-ml="രസകരമായ പസിലുകളിലൂടെ ആരോഗ്യവുമായി ബന്ധപ്പെട്ട വാക്കുകൾ കണ്ടെത്തൂ.">
-                        Discover health-related words through fun puzzles.
-                    </p>
-
-                    <button class="game-btn" type="button"
-                            disabled>
-                        Let's Play
-                    </button>
-
+                    <h4>Health Word Puzzle</h4>
+                    <p>Discover health-related words through fun puzzles.</p>
+                    <button class="game-btn" disabled>Let's Play</button>
                 </div>
             </div>
 
         </div>
-    </div> <div id="memory-game" class="memory-board"></div>
 
-<p id="memory-message">
-    Find all matching pairs! 🌸
-</p>
+        <!-- MEMORY GAME LOGO -->
 
-<button class="game-btn" onclick="startMemoryGame()">
-    Start Game
-</button>
+<div class="col-md-4">
+    <div class="game-card text-center memory-logo"
+         onclick="openMemoryGame()">
 
-</section>
-<div class="memory-game-container">
+        <div class="game-icon">🧠</div>
 
-    <div id="memory-game" class="memory-board"></div>
+        <h4>Memory Match</h4>
 
-    <p id="memory-message">
-        Find all matching pairs! 🌸
-    </p>
+        <p>
+            Test your memory with a fun matching game.
+        </p>
 
-    <p id="memory-score">Moves: 0</p>
+        <button class="game-btn" type="button">
+            Play Now 🌸
+        </button>
 
-    <button class="game-btn" onclick="startMemoryGame()">
-        Start Game
-    </button>
-<div id="memory-game" class="memory-board"></div>
-<h4 id="level-title">Level 1 - Easy 🌸</h4>
-
-<p id="level-progress">Level 1 of 10</p>
-
-<p id="memory-timer">Time: 00:00</p>
-
-<select id="memory-level" class="form-select mb-3">
-    <option value="1">Level 1 - Easy</option>
-    <option value="2" disabled>Level 2 - Easy 🔒</option>
-    <option value="3" disabled>Level 3 - Medium 🔒</option>
-    <option value="4" disabled>Level 4 - Medium 🔒</option>
-    <option value="5" disabled>Level 5 - Medium 🔒</option>
-    <option value="6" disabled>Level 6 - Hard 🔒</option>
-    <option value="7" disabled>Level 7 - Hard 🔒</option>
-    <option value="8" disabled>Level 8 - Very Hard 🔒</option>
-    <option value="9" disabled>Level 9 - Expert 🔒</option>
-    <option value="10" disabled>Level 10 - Master 🔒</option>
-</select>
+    </div>
 </div>
-<p id="memory-score">Moves: 0</p>
-<p id="memory-points">Total Points: 0</p>
 <!-- FOOTER SECTION -->
 <footer class="footer">
     <div class="container text-center">

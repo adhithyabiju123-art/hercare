@@ -26,7 +26,7 @@
         </div>
     </nav>
 
-    <!-- HOME SECTION -->
+  <!-- HOME SECTION -->
     <section class="hero">
 
         <div class="container">
@@ -50,7 +50,7 @@
 
                     </p>
 
-                    <a href="#features" class="btn btn-primary"
+                    <a href="#" class="btn btn-primary"
                        data-en="GET STARTED"
                        data-ml="തുടങ്ങാം">
                         GET STARTED
@@ -237,6 +237,7 @@
     </div>
 
 </section>
+
 <!--Awareness Section-->
 <section class="awareness py-5" id="awareness">
 
@@ -427,7 +428,51 @@
     </div>
 
 </section>
-<!-- MEMORY GAME -->
+<div class="cycle-note text-center mt-5">
+
+    <h3 data-en="Every Body Is Different!"
+        data-ml="ഓരോ ശരീരവും വ്യത്യസ്തമാണ്!">
+        Every Body Is Different!
+    </h3>
+
+    <p data-en="Every person may have a different menstrual cycle length. A typical adult menstrual cycle is around 21–35 days. Period duration and symptoms can also vary from person to person."
+       data-ml="ഓരോ വ്യക്തിയുടെയും ആർത്തവചക്രത്തിന്റെ ദൈർഘ്യം വ്യത്യസ്തമായിരിക്കാം. പ്രായപൂർത്തിയായവരിൽ സാധാരണയായി ആർത്തവചക്രം 21–35 ദിവസങ്ങൾ വരെയാകാം. ആർത്തവദൈർഘ്യവും ലക്ഷണങ്ങളും ഓരോരുത്തരിലും വ്യത്യാസപ്പെടാം.">
+        Every person may have a different menstrual cycle length. A typical adult menstrual cycle is around 21–35 days. Period duration and symptoms can also vary from person to person.
+    </p>
+
+    <small data-en="Note: The phase day ranges shown above are approximate."
+           data-ml="ശ്രദ്ധിക്കുക: മുകളിൽ നൽകിയിരിക്കുന്ന ഘട്ടങ്ങളുടെ ദിവസങ്ങൾ ഏകദേശമാണ്.">
+        Note: The phase day ranges shown above are approximate.
+    </small>
+
+</div>
+<!-- INTERACTIVE ZONE -->
+<section class="interactive-zone py-5" id="games">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 data-en="Interactive Zone"
+                data-ml="ഇന്ററാക്ടീവ് സോൺ">
+                Interactive Zone
+            </h2>
+
+            <p data-en="A Little Fun, A Little Relaxation 🌸"
+               data-ml="അൽപ്പം വിനോദം, അൽപ്പം വിശ്രമം 🌸">
+                A Little Fun, A Little Relaxation 🌸
+            </p>
+
+            <p data-en="Refresh your mind with fun and relaxing activities."
+               data-ml="രസകരവും വിശ്രമകരവുമായ പ്രവർത്തനങ്ങളിലൂടെ മനസ്സ് പുതുക്കൂ.">
+                Refresh your mind with fun and relaxing activities.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- MEMORY GAME -->
             <div class="col-md-4">
                 <div class="game-card text-center">
 
@@ -511,7 +556,41 @@
 </button>
 
 </section>
+<div class="memory-game-container">
 
+    <div id="memory-game" class="memory-board"></div>
+
+    <p id="memory-message">
+        Find all matching pairs! 🌸
+    </p>
+
+    <p id="memory-score">Moves: 0</p>
+
+    <button class="game-btn" onclick="startMemoryGame()">
+        Start Game
+    </button>
+<div id="memory-game" class="memory-board"></div>
+<h4 id="level-title">Level 1 - Easy 🌸</h4>
+
+<p id="level-progress">Level 1 of 10</p>
+
+<p id="memory-timer">Time: 00:00</p>
+
+<select id="memory-level" class="form-select mb-3">
+    <option value="1">Level 1 - Easy</option>
+    <option value="2" disabled>Level 2 - Easy 🔒</option>
+    <option value="3" disabled>Level 3 - Medium 🔒</option>
+    <option value="4" disabled>Level 4 - Medium 🔒</option>
+    <option value="5" disabled>Level 5 - Medium 🔒</option>
+    <option value="6" disabled>Level 6 - Hard 🔒</option>
+    <option value="7" disabled>Level 7 - Hard 🔒</option>
+    <option value="8" disabled>Level 8 - Very Hard 🔒</option>
+    <option value="9" disabled>Level 9 - Expert 🔒</option>
+    <option value="10" disabled>Level 10 - Master 🔒</option>
+</select>
+</div>
+<p id="memory-score">Moves: 0</p>
+<p id="memory-points">Total Points: 0</p>
 <!-- FOOTER SECTION -->
 <footer class="footer">
     <div class="container text-center">
@@ -541,7 +620,4 @@
     <script src="script.js"></script>
 
 </body>
-</html>
-
-</body>
-</html>
+</html>  
