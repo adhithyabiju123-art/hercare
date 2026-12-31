@@ -47,3 +47,79 @@ const observer = new IntersectionObserver((entries) => {
 });
 
 observer.observe(awareness);
+// MEMORY MATCHING GAME
+
+const memoryEmojis = ["🌸", "🌷", "🦋", "🌼", "🌸", "🌷", "🦋", "🌼"];
+
+let firstCard = null;
+let secondCard = null;
+let lockBoard = false;
+let matchedPairs = 0;
+
+function startMemoryGame() {
+    const gameBoard = document.getElementById("memory-game");
+
+    if (!gameBoard) return;
+
+    gameBoard.innerHTML = "";
+    firstCard = null;
+    secondCard = null;
+    lockBoard = false;
+    matchedPairs = 0;
+
+    const shuffledEmojis = [...memoryEmojis]
+        .sort(() => Math.random() - 0.5);
+
+    shuffledEmojis.forEach((emoji) => {
+        const card = document.createElement("button");
+
+        card.className = "memory-card";
+        card.textContent = "❔";
+        card.dataset.emoji = emoji;
+
+        card.addEventListener("click", function () {
+            if (lockBoard || card === firstCard || card.classList.contains("matched")) {
+                return;
+            }
+
+            card.textContent = emoji;
+
+            if (!firstCard) {
+                firstCard = card;
+                return;
+            }
+
+            secondCard = card;
+            lockBoard = true;
+
+            if (firstCard.dataset.emoji === secondCard.dataset.emoji) {
+                firstCard.classList.add("matched");
+                secondCard.classList.add("matched");
+
+                matchedPairs++;
+                firstCard = null;
+                secondCard = null;
+                lockBoard = false;
+
+                if (matchedPairs === 4) {
+                    document.getElementById("memory-message").textContent =
+                        "Congratulations! You matched all the pairs! 🎉";
+                }
+            } else {
+                setTimeout(() => {
+                    firstCard.textContent = "❔";
+                    secondCard.textContent = "❔";
+
+                    firstCard = null;
+                    secondCard = null;
+                    lockBoard = false;
+                }, 800);
+            }
+        });
+
+        gameBoard.appendChild(card);
+    });
+
+    document.getElementById("memory-message").textContent =
+        "Find all matching pairs! 🌸";
+}

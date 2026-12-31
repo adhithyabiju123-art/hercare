@@ -335,3 +335,110 @@ body {
     font-size: 14px;
     margin-bottom: 0;
 }
+/* GAMES SECTION */
+.games-section {
+    background: rgba(255, 255, 255, 0.88);
+    margin: 30px 20px;
+    padding: 60px 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.games-section h2 {
+    color: #bd5485;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.games-section p {
+    color: #493744;
+    line-height: 1.7;
+}
+
+.game-card {
+    background: #fff0f6;
+    padding: 30px 20px;
+    height: 100%;
+    border-radius: 18px;
+    border: 1px solid #f4c5d8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(189, 84, 133, 0.2);
+}
+
+.game-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.game-card h4 {
+    color: #bd5485;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.game-card p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.game-btn {
+    background: #c45b89;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.game-btn:hover {
+    background: #a83f70;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .games-section {
+        margin: 20px 10px;
+        padding: 40px 15px;
+    }
+
+    .games-section h2 {
+        font-size: 25px;
+    }
+}
+.memory-board {
+    display: grid;
+    grid-template-columns: repeat(4, 65px);
+    gap: 12px;
+    justify-content: center;
+    margin: 25px auto;
+}
+
+.memory-card {
+    width: 65px;
+    height: 65px;
+    font-size: 28px;
+    background: white;
+    border: 2px solid #e9a4c2;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.memory-card.matched {
+    background: #f8dce9;
+    border-color: #bd5485;
+    cursor: default;
+}
+
+#memory-message {
+    text-align: center;
+    color: #bd5485;
+    font-weight: bold;
+}
